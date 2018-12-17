@@ -1,0 +1,1 @@
+[dipole calculator](http://www.csgnetwork.com/antennaedcalc.html)
