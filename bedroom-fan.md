@@ -6,6 +6,21 @@ Frequency: 303.875-303.875 MHz. More like 303.58 MHz, but confirmed with RTL-SDR
 
 ## Related Projects
 
+### to read
+
+[[https://www.instructables.com/id/RF-315433-MHz-Transmitter-receiver-Module-and-Ardu/]
+
+[[http://www.airspayce.com/mikem/arduino/VirtualWire/]]
+
+[rc-switch](https://github.com/sui77/rc-switch)
+
+[[https://www.buildcircuit.com/how-to-use-rf-module-with-arduino/]]
+
+[[https://forum.arduino.cc/index.php?topic=187421.0]]
+
+[[https://www.youtube.com/watch?v=RHJVyMYJ1XQ]]
+### Read
+
 https://www.instructables.com/id/Reverse-Engineer-RF-Remote-Controller-for-IoT/
 
 https://irrational.net/2014/03/23/reverse-engineering-a-ceiling-fan/
