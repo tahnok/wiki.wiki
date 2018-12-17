@@ -1,0 +1,1 @@
+[how to replace a solenoid for a hummidifier](https://www.thespruce.com/how-to-replace-humidifier-solenoid-1824751)
