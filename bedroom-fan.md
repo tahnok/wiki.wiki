@@ -19,6 +19,9 @@ Frequency: 303.875-303.875 MHz. More like 303.58 MHz, but confirmed with RTL-SDR
 [[https://forum.arduino.cc/index.php?topic=187421.0]]
 
 [[https://www.youtube.com/watch?v=RHJVyMYJ1XQ]]
+
+[[https://www.reddit.com/r/homeautomation/comments/7ly0qz/options_for_two_3way_switches_that_power_a_harbor/]]
+
 ### Read
 
 https://www.instructables.com/id/Reverse-Engineer-RF-Remote-Controller-for-IoT/
