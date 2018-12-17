@@ -2,7 +2,7 @@ Model: UC7082TA
 
 [FCC ID: CHQ7082TA](https://fccid.io/CHQ7082TA)
 
-Frequency: 303.875-303.875 MHz
+Frequency: 303.875-303.875 MHz. More like 303.58 MHz, but confirmed with RTL-SDR
 
 ## Related Projects
 
