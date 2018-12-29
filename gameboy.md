@@ -18,6 +18,8 @@ Notes and resources for gameboy development
 
 [[https://medium.com/@microaeris/getting-started-with-gba-development-on-linux-a2c17ea826ea]]
 
+[executing custom code on the gb](http://belial.blarzwurst.de/gbpaper/paper.pdf)
+
 ## games with source code
 
 [[https://github.com/SimonLarsen/tobutobugirl]]
