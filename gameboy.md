@@ -12,6 +12,8 @@ Notes and resources for gameboy development
 
 [to C or not to C](https://gist.github.com/ISSOtm/4f4d335c3fd258ad0dfc7d4d615409fd)
 
+[gameboy dev (lessons)](http://gameboy.mongenel.com/asmschool.html)
+
 [[https://pastebin.com/F3tHLj68]]
 
 [[https://medium.com/@microaeris/getting-started-with-gba-development-on-linux-a2c17ea826ea]]
