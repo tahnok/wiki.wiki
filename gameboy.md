@@ -23,3 +23,5 @@ Notes and resources for gameboy development
 [[https://github.com/SimonLarsen/tobutobugirl]]
 
 [2048](https://github.com/Sanqui/2048-gb)
+
+[flappyboy](http://voidptr.io/blog/2017/01/21/GameBoy.html)
