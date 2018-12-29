@@ -20,6 +20,8 @@ Notes and resources for gameboy development
 
 [executing custom code on the gb](http://belial.blarzwurst.de/gbpaper/paper.pdf)
 
+[How To Write a Simple Side Scrolling Game in GBDK Written Really Fucking Simply](https://pastebin.com/F3tHLj68)
+
 ## games with source code
 
 [[https://github.com/SimonLarsen/tobutobugirl]]
