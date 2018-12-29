@@ -5,3 +5,5 @@ Notes and resources for gameboy development
 [[https://github.com/gbdev/awesome-gbdev]]
 
 [ultimate gameboy talk](https://m.youtube.com/watch?v=HyzD8pNlpwI)
+
+[gameboy CPU manual](http://marc.rawer.de/Gameboy/Docs/GBCPUman.pdf)
