@@ -11,3 +11,13 @@ Notes and resources for gameboy development
 [getting started](http://www.loirak.com/gameboy/gbprog.php)
 
 [to C or not to C](https://gist.github.com/ISSOtm/4f4d335c3fd258ad0dfc7d4d615409fd)
+
+[[https://pastebin.com/F3tHLj68]]
+
+[[https://medium.com/@microaeris/getting-started-with-gba-development-on-linux-a2c17ea826ea]]
+
+## games with source code
+
+[[https://github.com/SimonLarsen/tobutobugirl]]
+
+[2048](https://github.com/Sanqui/2048-gb)
