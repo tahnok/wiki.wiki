@@ -9,3 +9,5 @@ Notes and resources for gameboy development
 [gameboy CPU manual](http://marc.rawer.de/Gameboy/Docs/GBCPUman.pdf)
 
 [getting started](http://www.loirak.com/gameboy/gbprog.php)
+
+[to C or not to C](https://gist.github.com/ISSOtm/4f4d335c3fd258ad0dfc7d4d615409fd)
