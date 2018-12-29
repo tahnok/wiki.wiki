@@ -16,12 +16,12 @@
 (via https://askubuntu.com/questions/200801/how-should-a-raid-partition-be-created-and-configured-using-parted)
 
 ```
-parted -a /dev/sdN
+parted -a optimal /dev/sdN
 
-mktable gpt
-
+mktable gpt 
 
 mkpart 1
+# any partition type
 2048s
 -2048s
 set 1 raid on
