@@ -11,6 +11,11 @@
 
 `mdadm --create --level=1 --raid-devices=2 /dev/md0 /dev/sda1 /dev/sdb1`
 
+## Removing an unplugged / failed disk
+
+`mdadm /dev/md0 --remove detached`
+
+
 ## Preparing a disk for the mirror
 
 (via https://askubuntu.com/questions/200801/how-should-a-raid-partition-be-created-and-configured-using-parted)
