@@ -22,6 +22,8 @@ Notes and resources for gameboy development
 
 [How To Write a Simple Side Scrolling Game in GBDK Written Really Fucking Simply](https://pastebin.com/F3tHLj68)
 
+[essential C](http://cslibrary.stanford.edu/101/EssentialC.pdf)
+
 ## games with source code
 
 [[https://github.com/SimonLarsen/tobutobugirl]]
