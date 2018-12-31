@@ -24,6 +24,12 @@ Notes and resources for gameboy development
 
 [essential C](http://cslibrary.stanford.edu/101/EssentialC.pdf)
 
+[gbz80 vs other arch](http://www.chibiakumas.com/z80/Gameboy.php)
+
+[wiki resources](http://gbdev.gg8.se/wiki/articles/Tutorials)
+
+[university course](https://github.com/gb-archive/ECE238Spr08)
+
 ## games with source code
 
 [[https://github.com/SimonLarsen/tobutobugirl]]
@@ -31,3 +37,9 @@ Notes and resources for gameboy development
 [2048](https://github.com/Sanqui/2048-gb)
 
 [flappyboy](http://voidptr.io/blog/2017/01/21/GameBoy.html)
+
+[tuff boy](http://bonsaiden.github.io/Tuff.gb/)
+
+## Best of
+
+[getting started](http://peterwynroberts.com/?p=10)
