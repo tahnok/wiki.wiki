@@ -43,3 +43,5 @@ Notes and resources for gameboy development
 ## Best of
 
 [getting started](http://peterwynroberts.com/?p=10)
+
+[hello world in rgbds](https://github.com/nezticle/rgbds-template)
