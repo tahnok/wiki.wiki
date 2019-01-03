@@ -45,3 +45,5 @@ Notes and resources for gameboy development
 [getting started](http://peterwynroberts.com/?p=10)
 
 [hello world in rgbds](https://github.com/nezticle/rgbds-template)
+
+[gameboy instruction set series](https://realboyemulator.wordpress.com/2013/01/01/the-nintendo-game-boy-1/)
