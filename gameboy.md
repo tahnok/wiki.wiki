@@ -40,6 +40,8 @@ Notes and resources for gameboy development
 
 [tuff boy](http://bonsaiden.github.io/Tuff.gb/)
 
+[uCity (GBA)](https://github.com/AntonioND/ucity)
+
 ## Best of
 
 [getting started](http://peterwynroberts.com/?p=10)
