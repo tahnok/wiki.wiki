@@ -49,3 +49,5 @@ Notes and resources for gameboy development
 [hello world in rgbds](https://github.com/nezticle/rgbds-template)
 
 [gameboy instruction set series](https://realboyemulator.wordpress.com/2013/01/01/the-nintendo-game-boy-1/)
+
+[using GBDK and backgrounds](https://videlais.com/2016/07/04/programming-game-boy-games-using-gbdk-part-2-placing-tiles-and-moving-sprites/)
