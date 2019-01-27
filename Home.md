@@ -12,3 +12,4 @@ Projects:
  - [[cuttle2fish]]
  - [[bedroom fan]]
  - [[gameboy]]
+ - [[weather]]
