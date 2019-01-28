@@ -56,7 +56,7 @@ Notes and resources for gameboy development
 
 [[http://gbdev.gg8.se/wiki/articles/Gameboy_sound_hardware]]
 
-[[http://gbdev.gg8.se/wiki/articles/Sound_Controller]
+[[http://gbdev.gg8.se/wiki/articles/Sound_Controller]]
 
 [[http://bgb.bircd.org/pandocs.htm]]
 
