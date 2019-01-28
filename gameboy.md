@@ -51,3 +51,15 @@ Notes and resources for gameboy development
 [gameboy instruction set series](https://realboyemulator.wordpress.com/2013/01/01/the-nintendo-game-boy-1/)
 
 [using GBDK and backgrounds](https://videlais.com/2016/07/04/programming-game-boy-games-using-gbdk-part-2-placing-tiles-and-moving-sprites/)
+
+## Sound
+
+[[http://gbdev.gg8.se/wiki/articles/Gameboy_sound_hardware]]
+
+[[http://gbdev.gg8.se/wiki/articles/Sound_Controller]
+
+[[http://bgb.bircd.org/pandocs.htm]]
+
+[[https://fms.komkon.org/GameBoy/Tech/Software.html]]
+
+[[http://www.devrs.com/gb/files/sndtab.html]]
