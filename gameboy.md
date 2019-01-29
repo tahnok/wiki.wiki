@@ -65,3 +65,5 @@ Notes and resources for gameboy development
 [[https://fms.komkon.org/GameBoy/Tech/Software.html]]
 
 [[http://www.devrs.com/gb/files/sndtab.html]]
+
+[ROM to play around with sound channels](https://github.com/Zal0/GBSoundDemo)
