@@ -1,0 +1,1 @@
+https://hackaday.io/project/162089-magnetic-loop-antennas-for-qrp-amateur-radio
