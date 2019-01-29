@@ -52,6 +52,8 @@ Notes and resources for gameboy development
 
 [using GBDK and backgrounds](https://videlais.com/2016/07/04/programming-game-boy-games-using-gbdk-part-2-placing-tiles-and-moving-sprites/)
 
+[building tic tac toe (in FRENCH)](https://blog.flozz.fr/2018/10/29/developpement-gameboy-3-projet-1-tic-tac-toe/)
+
 ## Sound
 
 [[http://gbdev.gg8.se/wiki/articles/Gameboy_sound_hardware]]
