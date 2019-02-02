@@ -54,6 +54,8 @@ Notes and resources for gameboy development
 
 [building tic tac toe (in FRENCH)](https://blog.flozz.fr/2018/10/29/developpement-gameboy-3-projet-1-tic-tac-toe/)
 
+[[http://reinerziegler.de.mirrors.gg8.se/readplus.htm#Home%20made%20carts]] (not read yet, but Randy recommends)
+
 ## Sound
 
 [[http://gbdev.gg8.se/wiki/articles/Gameboy_sound_hardware]]
