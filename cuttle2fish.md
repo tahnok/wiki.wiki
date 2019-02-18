@@ -93,6 +93,17 @@ Using a USB PCB footprint from [USBArmory](https://github.com/inversepath/usbarm
 
 23 x 47 mm
 
+# Software
+
+## SPI
+
+[alternate pin for CAN](https://github.com/libopencm3/libopencm3-examples/blob/master/examples/stm32/f1/obldc-strip/can/can.c#L69)
+
+[gpio_primary_remap](http://libopencm3.org/docs/latest/stm32f1/html/gpio_8c_source.html#l00169)
+
+
+
+
 ## References
 
 [stm32f103 order information](https://i.imgur.com/LTHdG1Q.png)
