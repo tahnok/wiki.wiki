@@ -17,3 +17,8 @@ https://hackaday.io/project/20458-osug-open-source-underwater-glider <- glider, 
 https://hackaday.io/project/8343-borgcube-rov
 
 http://dzlsevilgeniuslair.blogspot.com/search/label/ROV
+
+https://www.ardusub.com/introduction/features.html
+
+https://www.bluerobotics.com/
+
