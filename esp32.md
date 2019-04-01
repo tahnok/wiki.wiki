@@ -3,3 +3,6 @@
 https://docs.zerynth.com/latest/official/board.zerynth.doit_esp32/docs/index.html
 
 [pinout](https://cdn.hackaday.io/files/869123718443008/ESP32-Devkit-Pinout_19.pdf)
+
+[setup](https://randomnerdtutorials.com/getting-started-with-esp32/)
+
