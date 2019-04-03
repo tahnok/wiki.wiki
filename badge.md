@@ -32,3 +32,10 @@ based on DEPG0290B01
 
 [amazon](https://www.amazon.ca/Resolution-Electronic-interface-Controller-Raspberry/dp/B071JFRV2S/ref=sr_1_3?crid=24RZ882R50NXH&keywords=waveshare+epaper&qid=1551543475&s=gateway&sprefix=waveshare%2Caps%2C195&sr=8-3) $32
 
+
+## Software
+
+MQTT: https://github.com/256dpi/arduino-mqtt
+
+
+
