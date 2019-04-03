@@ -6,3 +6,7 @@ https://docs.zerynth.com/latest/official/board.zerynth.doit_esp32/docs/index.htm
 
 [setup](https://randomnerdtutorials.com/getting-started-with-esp32/)
 
+
+## Arduino
+
+Add `https://dl.espressif.com/dl/package_esp32_index.json`
