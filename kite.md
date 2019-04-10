@@ -1,0 +1,1 @@
+Simple delta pattern https://makezine.com/projects/build-kite-aerial-photography-rig/
