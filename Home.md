@@ -7,10 +7,4 @@ This is a wiki for Wesley/Tahnok
 
 mirrored to [[https://github.com/tahnok/wiki]]
 
-Projects:
-
- - [[cuttle2fish]]
- - [[bedroom fan]]
- - [[gameboy]]
- - [[weather]]
- - [[submersible]]
+<<GlobalTOC()>>
