@@ -1,3 +1,7 @@
 Simple delta pattern https://makezine.com/projects/build-kite-aerial-photography-rig/
 
 Genki http://gronier.chez.com/cerfsvplans.html
+
+> Some of the most widely used kites for KAP are Flowforms, Rokkakus, and Doperos
+Photo op, Meredith
+
