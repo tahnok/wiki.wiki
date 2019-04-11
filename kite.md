@@ -6,4 +6,11 @@ Genki http://gronier.chez.com/cerfsvplans.html
 Photo op, Meredith
 
 
-Flowform / parafoil are similar soft kites. 
+Flowform / parafoil are similar soft kites.
+
+
+## stores
+
+ http://www.brooxes.com/newsite/BBKK/kitesales.html
+
+https://www.kiteguys.ca/adult/
