@@ -5,3 +5,5 @@ Genki http://gronier.chez.com/cerfsvplans.html
 > Some of the most widely used kites for KAP are Flowforms, Rokkakus, and Doperos
 Photo op, Meredith
 
+
+Flowform / parafoil are similar soft kites. 
