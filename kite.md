@@ -22,6 +22,8 @@ Flowform / parafoil are similar soft kites.
 
 https://www.kiteguys.ca/adult/
 
+https://www.amazon.ca/Breeze-Rainbow-Conyne-Delta-6-Feet/dp/B00C9T4HDG
+
 ## deltas
 
 [garbage bag delta](https://www.my-best-kite.com/how-to-build-a-delta-kite-s.html)
