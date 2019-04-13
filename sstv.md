@@ -2,7 +2,7 @@ https://www.sigidwiki.com/wiki/Slow-Scan_Television_(SSTV)
 
 ## ISS
 
- - feq: 148.50 MHz
+ - feq: 145.80MHz
  - mode: (n)FM
  - bandwidth: ??
 
