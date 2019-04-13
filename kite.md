@@ -1,5 +1,7 @@
 [kite design basics](http://wiki.dtonline.org/index.php/Kite_Design_Basics)
 
+[why kite's fly](http://www.gombergkites.com/nkm/why.html)
+
 Types of kites:
 
  - parafoil
