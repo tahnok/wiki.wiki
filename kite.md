@@ -21,3 +21,7 @@ Flowform / parafoil are similar soft kites.
  http://www.brooxes.com/newsite/BBKK/kitesales.html
 
 https://www.kiteguys.ca/adult/
+
+## deltas
+
+[garbage bag delta](https://www.my-best-kite.com/how-to-build-a-delta-kite-s.html)
