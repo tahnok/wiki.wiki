@@ -1,3 +1,5 @@
+[kite design basics](http://wiki.dtonline.org/index.php/Kite_Design_Basics)
+
 Types of kites:
 
  - parafoil
