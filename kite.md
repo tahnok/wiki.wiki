@@ -25,3 +25,6 @@ https://www.kiteguys.ca/adult/
 ## deltas
 
 [garbage bag delta](https://www.my-best-kite.com/how-to-build-a-delta-kite-s.html)
+
+60" angle? [kids science project](https://www.sciencefriday.com/wp-content/uploads/2017/02/Susans-Delta-Kite-Building-Instructions.pdf)
+
