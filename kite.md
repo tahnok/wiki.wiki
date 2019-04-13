@@ -32,3 +32,4 @@ https://www.amazon.ca/Breeze-Rainbow-Conyne-Delta-6-Feet/dp/B00C9T4HDG
 
 60" angle? [kids science project](https://www.sciencefriday.com/wp-content/uploads/2017/02/Susans-Delta-Kite-Building-Instructions.pdf)
 
+http://wiki.dtonline.org/index.php/Delta_Kite_Construction
