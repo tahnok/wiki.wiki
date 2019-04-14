@@ -7,6 +7,7 @@ Types of kites:
  - parafoil
  - sled kite
  - delta
+ - rokkaku
 
 
 Simple delta pattern https://makezine.com/projects/build-kite-aerial-photography-rig/
