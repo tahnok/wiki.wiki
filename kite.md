@@ -17,9 +17,11 @@ Photo op, Meredith
 
 [NASA KiteModeler](https://www.grc.nasa.gov/WWW/K-12/airplane/kiteprog.html)
 
+http://kite.org/education/
+
 ## stores
 
- http://www.brooxes.com/newsite/BBKK/kitesales.html
+http://www.brooxes.com/newsite/BBKK/kitesales.html
 
 https://www.kiteguys.ca/adult/
 
