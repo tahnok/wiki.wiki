@@ -19,6 +19,8 @@ Photo op, Meredith
 
 http://kite.org/education/
 
+[An engineering methodology for kite design](https://repository.tudelft.nl/islandora/object/uuid:cdece38a-1f13-47cc-b277-ed64fdda7cdf/)
+
 ## stores
 
 http://www.brooxes.com/newsite/BBKK/kitesales.html
