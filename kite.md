@@ -39,6 +39,8 @@ http://wiki.dtonline.org/index.php/Delta_Kite_Construction
 
 Simple delta pattern https://makezine.com/projects/build-kite-aerial-photography-rig/
 
+https://publiclab.org/notes/mathew/7-19-2012/easy-cut-delta-kite-plans
+
 
 ## sled
 
