@@ -15,3 +15,8 @@ https://www.my-best-kite.com/how-to-build-a-delta-kite-s.html
 ## D&T Online Delta
 
 http://wiki.dtonline.org/index.php/Delta_Kite_Construction
+
+
+## automatic attachment adjuster
+
+https://youtu.be/N3EuG1MKuA4
