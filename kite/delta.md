@@ -2,6 +2,8 @@
 
 https://publiclab.org/notes/mathew/7-19-2012/easy-cut-delta-kite-plans
 
+[[/kite/delta/public lab delta kite plans.pdf]]
+
 ## Makezine Delta
 
 https://makezine.com/projects/build-kite-aerial-photography-rig/
