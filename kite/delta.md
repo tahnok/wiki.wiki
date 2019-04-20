@@ -2,11 +2,18 @@
 
 Anatomy of a delta.
 
+## Information
+
+A delta kite is characterized by it's prominent triangle shape. The most common shape is an isosceles triangle. There are spars along the spine (aka down the "middle" of the triangle), 3/4 from bottom of the leading edges (the 2 sides from the "point") and a spreader perpendicular to the spine located somewhere.
+
+Dan Leigh seems to have a been a popular kite enthusiast from the UK who wrote up a lot of information on his site. It is now offline, but mirrored on archive.org [dan leigh delta kites on archive.org](https://web.archive.org/web/20160730141943/http://www.deltas.freeserve.co.uk/contents.html#top)
+
 ## Plans
 
  - [Public Lab Delta](https://publiclab.org/notes/mathew/7-19-2012/easy-cut-delta-kite-plans) [[/kite/delta/public lab delta kite plans.pdf]]
  - [Makezine Delta](https://makezine.com/projects/build-kite-aerial-photography-rig/)
  - [MyBestKite Delta](https://www.my-best-kite.com/how-to-build-a-delta-kite-s.html)
+ - [Dan Leigh Standard Delta](https://www.kiteplans.org/planos/dandelta/plan.html)
 
 
 ## Mods
