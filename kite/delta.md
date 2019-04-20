@@ -3,7 +3,7 @@ Anatomy of a delta.
 
 ## Delta Plans
 
- - [Public Lab Delta](https://publiclab.org/notes/mathew/7-19-2012/easy-cut-delta-kite-plans) [mirrored](/kite/delta/public lab delta kite plans.pdf)
+ - [Public Lab Delta](https://publiclab.org/notes/mathew/7-19-2012/easy-cut-delta-kite-plans) [mirrored](/kite/delta/public\ lab\ delta\ kite plans.pdf)
 
 ## Makezine Delta
 
