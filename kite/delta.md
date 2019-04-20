@@ -1,10 +1,9 @@
 [[/kite/delta/delta.gif]]
+Anatomy of a delta.
 
-## Public Lab Delta
+## Delta Plans
 
-https://publiclab.org/notes/mathew/7-19-2012/easy-cut-delta-kite-plans
-
-[[/kite/delta/public lab delta kite plans.pdf]]
+ - [Public Lab Delta](https://publiclab.org/notes/mathew/7-19-2012/easy-cut-delta-kite-plans) [mirrored](/kite/delta/public lab delta kite plans.pdf)
 
 ## Makezine Delta
 
