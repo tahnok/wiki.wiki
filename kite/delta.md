@@ -13,7 +13,7 @@ Dan Leigh seems to have a been a popular kite enthusiast from the UK who wrote u
  - [Public Lab Delta](https://publiclab.org/notes/mathew/7-19-2012/easy-cut-delta-kite-plans) [[/kite/delta/public lab delta kite plans.pdf]]
  - [Makezine Delta](https://makezine.com/projects/build-kite-aerial-photography-rig/)
  - [MyBestKite Delta](https://www.my-best-kite.com/how-to-build-a-delta-kite-s.html)
- - [Dan Leigh Standard Delta](https://www.kiteplans.org/planos/dandelta/plan.html)
+ - [Dan Leigh Standard Delta](http://www.deltakites.com/plan.html) [mirror](https://www.kiteplans.org/planos/dandelta/plan.html)
 
 
 ## Mods
