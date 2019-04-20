@@ -39,3 +39,6 @@ MQTT: https://github.com/256dpi/arduino-mqtt
 
 
 
+## references
+
+[papyr: eInk + ble + coincell](https://www.tindie.com/products/ElectronutLabs/papyr-nordic-nrf52840-epaper-display/)
