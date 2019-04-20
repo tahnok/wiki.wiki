@@ -1,3 +1,5 @@
+[[/kite/delta/delta.gif]]
+
 ## Public Lab Delta
 
 https://publiclab.org/notes/mathew/7-19-2012/easy-cut-delta-kite-plans
