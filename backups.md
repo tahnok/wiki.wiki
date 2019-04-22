@@ -1,5 +1,7 @@
-```
-mport urllib2
+# Github backup
+
+```python
+import urllib2
 import json
 import os
 
@@ -18,4 +20,10 @@ for repo in repos:
     else:
         print("cloning...")
         os.system("git clone %s %s" % (repo['clone_url'], path))
+```
+
+# Links from Wiki extraction
+
+```sh
+grep -rh -Eo '(https?://[^] \)]+)' **.md
 ```
