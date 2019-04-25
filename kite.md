@@ -37,6 +37,8 @@ http://davewirth.blogspot.com/2012/04/diy-how-to-make-tyvek-flow-form-kite.html 
 
 [NASA AeroPod](https://technology.nasa.gov/patent/GSC-TOPS-10) [more](https://www.globe.gov/web/aren-project/overview/aerokats/aeropods)
 
+[Skypod GPS logger](https://publiclab.org/wiki/skypod-gps-logger)
+
 ## stores / supplies
 
 http://www.brooxes.com/newsite/BBKK/kitesales.html
