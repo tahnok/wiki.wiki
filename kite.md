@@ -1,5 +1,7 @@
 [How to fly a kite](https://www.globe.gov/documents/23174792/0/howtoflyakite-revised.pdf/c769ab8c-ca10-4dc5-9611-9538d7f5943f)
 
+[PublicLab kite mapping wiki](https://publiclab.org/wiki/kite-mapping)
+
 Types of kites:
 
  - parafoil
