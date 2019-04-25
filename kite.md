@@ -21,6 +21,11 @@ http://kite.org/education/
 
 [An engineering methodology for kite design](https://repository.tudelft.nl/islandora/object/uuid:cdece38a-1f13-47cc-b277-ed64fdda7cdf/)
 
+## Payloads
+
+[NASA AeroPod](https://technology.nasa.gov/patent/GSC-TOPS-10) [more](https://www.globe.gov/web/aren-project/overview/aerokats/aeropods)
+
+
 ## stores
 
 http://www.brooxes.com/newsite/BBKK/kitesales.html
@@ -29,18 +34,11 @@ https://www.kiteguys.ca/adult/
 
 https://www.amazon.ca/Breeze-Rainbow-Conyne-Delta-6-Feet/dp/B00C9T4HDG
 
+http://kaptery.com/
+
 ## deltas
 
-[garbage bag delta](https://www.my-best-kite.com/how-to-build-a-delta-kite-s.html)
-
-60" angle? [kids science project](https://www.sciencefriday.com/wp-content/uploads/2017/02/Susans-Delta-Kite-Building-Instructions.pdf)
-
-http://wiki.dtonline.org/index.php/Delta_Kite_Construction
-
-Simple delta pattern https://makezine.com/projects/build-kite-aerial-photography-rig/
-
-https://publiclab.org/notes/mathew/7-19-2012/easy-cut-delta-kite-plans
-https://publiclab.org/notes/mathew/11-4-2011/towards-tyvek-bamboo-delta-kit
+[Deltas](https://wiki.tahnok.ca/kite/delta)
 
 ## sled
 
