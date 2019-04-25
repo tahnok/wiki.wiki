@@ -41,6 +41,8 @@ http://davewirth.blogspot.com/2012/04/diy-how-to-make-tyvek-flow-form-kite.html 
 
 [Skypod GPS logger](https://publiclab.org/wiki/skypod-gps-logger)
 
+[Modern Devices wind sensor](https://moderndevice.com/product/wind-sensor-rev-p/) Seems to use a "heated wire" approach
+
 ## stores / supplies
 
 http://www.brooxes.com/newsite/BBKK/kitesales.html
