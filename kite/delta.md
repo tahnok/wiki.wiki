@@ -20,3 +20,9 @@ Dan Leigh seems to have a been a popular kite enthusiast from the UK who wrote u
 
  - [automatic attachment adjuster](https://youtu.be/N3EuG1MKuA4)
  - [tunnel keel](https://web.archive.org/web/20160728063247/http://www.deltas.freeserve.co.uk/tkplan.html)
+
+## Misc
+
+[kids science project](https://www.sciencefriday.com/wp-content/uploads/2017/02/Susans-Delta-Kite-Building-Instructions.pdf)
+
+https://publiclab.org/notes/mathew/11-4-2011/towards-tyvek-bamboo-delta-kit
