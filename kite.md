@@ -10,7 +10,7 @@ Types of kites:
  - rokkaku
  - dopero
  - [Genki](http://gronier.chez.com/cerfsvplans.html)
- - [[Bell tetrahydron]]
+ - [[Bell tetrahedron]]
 
 ## Kite Design
 
