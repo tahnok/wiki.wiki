@@ -12,7 +12,7 @@ Inspiration:
 
 [Sparkfun GPS buying guide](https://www.sparkfun.com/pages/GPS_Guide)
 
-MTK3339 [Adafruit $30 USD](https://www.adafruit.com/product/790), [AliExpress $16](https://www.aliexpress.com/item/FGPMMOPA6H-utilizes-the-MediaTek-new-generation-GPS-Chipset-MT3339/623742154.html), [AlieExpress $9](https://www.aliexpress.com/item/Free-Shipping-5pcs-pcs-Sixteen-Music-Box-Kits-electronic-production-Electronic-diy-production-spare-parts/32497102009.html?spm=2114.search0604.3.26.7b884753CuZaMN&ws_ab_test=searchweb0_0,searchweb201602_10_10065_10068_10130_10547_319_10059_10884_317_10548_10887_10696_321_322_10084_453_10083_454_10103_10618_10307_537_536,searchweb201603_6,ppcSwitch_0&algo_expid=f6641e14-11af-4640-aa3e-43b5a5dcb26b-4&algo_pvid=f6641e14-11af-4640-aa3e-43b5a5dcb26b)
+MTK3339 [Adafruit $30 USD](https://www.adafruit.com/product/790), [AliExpress $16](https://www.aliexpress.com/item/FGPMMOPA6H-utilizes-the-MediaTek-new-generation-GPS-Chipset-MT3339/623742154.html)
 
 
 SIM28 [Aliexpress $5](https://www.aliexpress.com/item/Original-GPS-module-SIM28-L1-frequency-GPS-module-SMT-type-and-Time-to-First-Fix-TTFF/32824420564.html?spm=2114.search0604.3.1.b20334d2Wz312g&ws_ab_test=searchweb0_0,searchweb201602_10_10065_10068_10130_10547_319_10059_10884_317_10548_10887_10696_321_322_10084_453_10083_454_10103_10618_10307_537_536,searchweb201603_6,ppcSwitch_0&algo_expid=4931c1fa-c9a6-4e78-b07c-0e1aebab3942-0&algo_pvid=4931c1fa-c9a6-4e78-b07c-0e1aebab3942)]
