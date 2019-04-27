@@ -46,6 +46,8 @@ http://davewirth.blogspot.com/2012/04/diy-how-to-make-tyvek-flow-form-kite.html 
 
 [Modern Devices wind sensor](https://moderndevice.com/product/wind-sensor-rev-p/) Seems to use a "heated wire" approach
 
+[Kite "messenger"](https://www.thingiverse.com/thing:1700993) (bring things "up" a kite line)
+
 ## stores / supplies
 
 http://www.brooxes.com/newsite/BBKK/kitesales.html
