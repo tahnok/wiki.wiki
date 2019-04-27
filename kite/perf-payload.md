@@ -22,7 +22,7 @@ NEO-6M [Ali Express $3.50](https://www.aliexpress.com/item/WAVGAT-GY-NEO6MV2-New
 
 [SAM R34](https://www.digikey.ca/en/product-highlight/m/microchip-technology/sam-r34-xplained-pro-evaluation-kit) BGA package LoRa + ARM core on a chip. Cost $9
 
-RFM95 is a comman LoRa module. [Seeed](https://www.seeedstudio.com/RFM95-Ultra-long-Range-Transceiver-Module-LoRa-Module-support-868M-frequency-p-2807.html), used in Feather Lora I think
+RFM95 is a comman LoRa module. [Seeed $7](https://www.seeedstudio.com/RFM95-Ultra-long-Range-Transceiver-Module-LoRa-Module-support-868M-frequency-p-2807.html), [aliexpress $5](https://www.aliexpress.com/item/RFM95-RFM95-wireless-transceiver-module-LoRa-spread-spectrum-communication-868MHz-915MHz-SX1276-16-16mm-8000m/32811523237.html?spm=2114.search0604.3.1.3ff03febBtGuJ6&ws_ab_test=searchweb0_0,searchweb201602_10_10065_10068_10130_10547_319_10059_10884_317_10548_10887_10696_321_322_10084_453_10083_454_10103_10618_10307_537_536,searchweb201603_6,ppcSwitch_0&algo_expid=40b7486c-913b-4412-a273-36ed09156db9-0&algo_pvid=40b7486c-913b-4412-a273-36ed09156db9) used in Feather Lora I think
 
 ## SD Card
 
