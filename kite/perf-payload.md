@@ -2,7 +2,11 @@ goal: measure performance of a kite by collecting GPS data, windspeed data and t
 
 # Hardware
 
+Inspiration: [Dragino LoRaWAN GPS Tracker LGT-92](https://www.aliexpress.com/store/product/LoRaWAN-GPS-Tracker-with-9-axis-accelerometer-LGT92/1390863_32966773282.html?spm=2114.12010608.0.0.5e7e5faaqfLx9J)
+
 ## GPS
+
+[MTK3339] [Adafruit $30 USD](https://www.adafruit.com/product/790), [AliExpress $16](https://www.aliexpress.com/item/FGPMMOPA6H-utilizes-the-MediaTek-new-generation-GPS-Chipset-MT3339/623742154.html)
 
 ## LoRa
 
