@@ -6,10 +6,11 @@ Types of kites:
 
  - parafoil
  - sled kite
- - delta
+ - [[delta]]
  - rokkaku
  - dopero
  - [Genki](http://gronier.chez.com/cerfsvplans.html)
+ - [[Bell tetrahydron]]
 
 ## Kite Design
 
