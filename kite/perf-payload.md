@@ -2,7 +2,10 @@ goal: measure performance of a kite by collecting GPS data, windspeed data and t
 
 # Hardware
 
-Inspiration: [Dragino LoRaWAN GPS Tracker LGT-92](https://www.aliexpress.com/store/product/LoRaWAN-GPS-Tracker-with-9-axis-accelerometer-LGT92/1390863_32966773282.html?spm=2114.12010608.0.0.5e7e5faaqfLx9J)
+Inspiration:
+
+ - [Dragino LoRaWAN GPS Tracker LGT-92](https://www.aliexpress.com/store/product/LoRaWAN-GPS-Tracker-with-9-axis-accelerometer-LGT92/1390863_32966773282.html?spm=2114.12010608.0.0.5e7e5faaqfLx9J)
+ - [TTGO T Beam](https://www.aliexpress.com/item/TTGO-T-Beam-ESP32-433-868-915Mhz-WiFi-Wireless-bluetooth-Module-ESP-32-GPS-NEO-6M/32923301991.html?spm=2114.search0604.3.55.18c4563bkgZqdB&ws_ab_test=searchweb0_0,searchweb201602_10_10065_10068_10130_10547_319_10059_10884_317_10548_10887_10696_321_322_10084_453_10083_454_10103_10618_10307_537_536,searchweb201603_6,ppcSwitch_0&algo_expid=6ed42228-747d-45dd-9b50-403776e5b3be-7&algo_pvid=6ed42228-747d-45dd-9b50-403776e5b3be)
 
 ## GPS
 
