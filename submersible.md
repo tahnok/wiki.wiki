@@ -22,3 +22,5 @@ https://www.ardusub.com/introduction/features.html
 
 https://www.bluerobotics.com/
 
+https://hackaday.com/2019/04/30/3d-printing-a-water-jet-drive/
+
