@@ -4,7 +4,7 @@
 
 Types of kites:
 
- - parafoil
+ - [[parafoil]]
  - sled kite
  - [[delta]]
  - rokkaku
@@ -33,10 +33,6 @@ http://kite.org/education/
 https://www.my-best-kite.com/how-to-make-a-soft-sled-kite.html
 
 [stormy sled](https://github.com/mathewlippincott/stormysled) designed for tyvek and cheapness
-
-### parafoil
-
-http://davewirth.blogspot.com/2012/04/diy-how-to-make-tyvek-flow-form-kite.html (unread)
 
 ## Payloads
 
