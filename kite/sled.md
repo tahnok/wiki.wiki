@@ -1,0 +1,1 @@
+[SOTA beams Antenna Lifting kite](https://www.sotabeams.co.uk/antenna-lifting-kite/)
