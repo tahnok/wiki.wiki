@@ -5,7 +5,7 @@
 Types of kites:
 
  - [[parafoil]]
- - sled kite
+ - [[sled]]
  - [[delta]]
  - rokkaku
  - dopero
@@ -23,16 +23,6 @@ Types of kites:
 http://kite.org/education/
 
 [An engineering methodology for kite design](https://repository.tudelft.nl/islandora/object/uuid:cdece38a-1f13-47cc-b277-ed64fdda7cdf/)
-
-### deltas
-
-[Deltas](https://wiki.tahnok.ca/kite/delta)
-
-### sled
-
-https://www.my-best-kite.com/how-to-make-a-soft-sled-kite.html
-
-[stormy sled](https://github.com/mathewlippincott/stormysled) designed for tyvek and cheapness
 
 ## Payloads
 
