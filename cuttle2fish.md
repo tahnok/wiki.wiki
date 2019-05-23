@@ -2,9 +2,9 @@
 
 [[https://github.com/tahnok/cuttle2fish]]
 
-## TODO
+## To fix
 
- - what pins are used for ADC?
+ - Need 1.5k ohm resistor between D_P/D+ and 3.3V (see https://hackaday.io/project/159821-taptdoa/log/150542-tiny-oops)
 
 ## Ordering
 
