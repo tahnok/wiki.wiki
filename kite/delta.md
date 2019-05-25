@@ -16,6 +16,7 @@ Dan Leigh seems to have a been a popular kite enthusiast from the UK who wrote u
  - [Dan Leigh Standard Delta](http://www.deltakites.com/plan.html) [mirror](https://www.kiteplans.org/planos/dandelta/plan.html)
  - [WildMind (JP), 3D printed parts](https://gogo.wildmind.jp/feed/howto/99)
 
+[spreader joint](https://www.thingiverse.com/thing:3653146)
 
 ## Mods
 
