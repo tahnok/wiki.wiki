@@ -1,0 +1,1 @@
+http://www.blueboxing.org/ccitt5.html
