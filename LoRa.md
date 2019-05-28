@@ -1,11 +1,18 @@
+## Modules
+
+HopeRF RFM9xHCW
+
+(note RFM69 is NOT LoRa compatible, but maybe similar pinout?)
+
+## Links
+
 https://ukhas.org.uk/guides:lora_tracking_guide
 
 [LoRaHam](https://github.com/travisgoodspeed/loraham)
 
 [Arduino Library for RF9X and familiy LoRa modules](http://www.airspayce.com/mikem/arduino/RadioHead/)
 
-[LoRa Pi gateway (to HAB hub)[www.daveakerman.com/?p=1719)
-
+[LoRa Pi gateway (to HAB hub)[www.daveakerman.com/?p=1719]
 
 
 [1 channel gateway (sparkfun)](https://learn.sparkfun.com/tutorials/esp32-lora-1-ch-gateway-lorawan-and-the-things-network)
