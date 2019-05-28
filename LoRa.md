@@ -2,7 +2,7 @@
 
 HopeRF RFM9xHCW
 
-(note RFM69 is NOT LoRa compatible, but maybe similar pinout?)
+(note RFM69 is NOT LoRa compatible, but maybe similar pinout?) [forum comparison](https://www.thethingsnetwork.org/forum/t/rfm95-vs-rfm95w/1938/4)
 
 ## Links
 
