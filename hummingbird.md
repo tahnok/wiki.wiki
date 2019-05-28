@@ -1,4 +1,4 @@
-goal: measure performance of a kite by collecting GPS data, windspeed data and transmitting that via LoRa to a base station. Should be cheap, light and not too hard to build
+goal: measure performance of a kite by collecting altitude, windspeed and maybe GPS; transmitting that via LoRa to a base station. Should be light and cheap
 
 # Hardware
 
