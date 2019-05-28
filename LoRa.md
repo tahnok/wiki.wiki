@@ -6,3 +6,6 @@ https://ukhas.org.uk/guides:lora_tracking_guide
 
 [LoRa Pi gateway (to HAB hub)[www.daveakerman.com/?p=1719)
 
+
+
+[1 channel gateway (sparkfun)](https://learn.sparkfun.com/tutorials/esp32-lora-1-ch-gateway-lorawan-and-the-things-network)
