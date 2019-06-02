@@ -20,6 +20,13 @@ Section 42: schematic checklist (pg 1163)
 
 [Digikey](https://www.digikey.ca/product-detail/en/microchip-technology/ATSAMD21G18A-AUT/ATSAMD21G18A-AUTCT-ND/4878879)
 
+*example designs*
+ - [Arduino Nano Zero](https://hackaday.io/project/18469-arduino-nano-zero) [schematic](https://cdn.hackaday.io/images/1397591479818191987.JPG)
+ - [SAMD21 LoRa Development Board with GPS](https://hackaday.io/project/165646-samd21-lora-development-board-with-gps) [schematic](https://cdn.hackaday.io/images/2448181558207593000.png)
+ - trinket m0 [schematic](https://cdn-learn.adafruit.com/assets/assets/000/045/723/original/adafruit_products_schem.png?1503525048)
+ - feather m0 LoRa [schematic](https://cdn-learn.adafruit.com/assets/assets/000/032/914/original/feather_schem.png?1465421956)
+
+
 ## BMP388
 
 [Digikey](https://www.digikey.ca/product-detail/en/bosch-sensortec/BMP388/828-1079-1-ND/8322640)
