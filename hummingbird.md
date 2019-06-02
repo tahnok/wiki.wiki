@@ -14,6 +14,10 @@ Inspiration:
 
 ATSAMD21G18A-AUT
 
+[datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/SAMD21-Family-DataSheet-DS40001882D.pdf#page=1163&zoom=auto,-205,709)
+
+Section 42: schematic checklist (pg 1163) 
+
 [Digikey](https://www.digikey.ca/product-detail/en/microchip-technology/ATSAMD21G18A-AUT/ATSAMD21G18A-AUTCT-ND/4878879)
 
 ## BMP388
