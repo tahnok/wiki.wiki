@@ -62,7 +62,7 @@ RFM95 is a comman LoRa module. [Seeed $7](https://www.seeedstudio.com/RFM95-Ultr
 
 [footprint](https://github.com/benwis/SparkFun-Kicad-Libraries)
 
-Software: [RadioHead](http://www.airspayce.com/mikem/arduino/RadioHead/classRH__RF95.html#details), [docs](http://www.airspayce.com/mikem/arduino/RadioHead/classRH__RF95.html#a274c170acdb53f55fd45445ab7f51889
+Software: [RadioHead](http://www.airspayce.com/mikem/arduino/RadioHead/classRH__RF95.html#details) [docs](http://www.airspayce.com/mikem/arduino/RadioHead/classRH__RF95.html#a274c170acdb53f55fd45445ab7f51889)
 
 ## SD Card
 
