@@ -7,6 +7,8 @@ goal: measure performance of a kite by collecting altitude, windspeed and maybe 
  - Is BMP388 Chip select active high or active low?
  - Is microSD SPI interface CS active high or active low?
  - How can I measure battery voltage
+ - Crystal capacitance ??
+ - pins for https://learn.adafruit.com/adafruit-si5351-clock-generator-breakout/overview and WSPR
 
 ## Inspiration:
 
