@@ -77,3 +77,7 @@ Options:
  1. Build my own anemometer
  1. Use cheap amazon anemometer
  1. [Modern Devices heated wire](https://moderndevice.com/product/wind-sensor-rev-p/)
+
+# Software
+
+[Pin definitions](https://hackaday.io/project/8007-hack/log/41354-docs-how-the-variant-system-works-on-arduino-zero-boards)
