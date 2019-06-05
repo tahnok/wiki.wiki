@@ -34,6 +34,14 @@ Section 42: schematic checklist (pg 1163)
  - trinket m0 [schematic](https://cdn-learn.adafruit.com/assets/assets/000/045/723/original/adafruit_products_schem.png?1503525048)
  - feather m0 LoRa [schematic](https://cdn-learn.adafruit.com/assets/assets/000/032/914/original/feather_schem.png?1465421956)
 
+## Power
+
+Mostly "inspired" by the adafruit feather
+
+Voltage regulator: LP2985 3.3V 150mA, [digikey](https://www.digikey.ca/product-detail/en/LP2985-33DBVR/296-18476-1-ND/809911/?itemSeq=294345010), [datasheet](http://www.ti.com/lit/ds/symlink/lp2985.pdf)
+
+Battery Charging PMIC: MCP73831 4.2V [digikey](https://www.digikey.ca/product-detail/en/microchip-technology/MCP73831T-2ACI-OT/MCP73831T-2ACI-OTCT-ND/1979802), [datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/20001984g.pdf)
+
 
 ## BMP388
 
@@ -68,7 +76,7 @@ Software: [RadioHead](http://www.airspayce.com/mikem/arduino/RadioHead/classRH__
 
 ## SD Card
 
-Need to pick one from digikey
+[selected "datasheet"](https://www.molex.com/pdm_docs/sd/5031821852_sd.pdf), [digikey part](https://www.digikey.ca/product-detail/en/5031821852/WM12834CT-ND/5823232/?itemSeq=294349909)
 
 ## Windspeed
 
