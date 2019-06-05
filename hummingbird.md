@@ -81,3 +81,5 @@ Options:
 # Software
 
 [Pin definitions](https://hackaday.io/project/8007-hack/log/41354-docs-how-the-variant-system-works-on-arduino-zero-boards)
+
+[How to use SERCOM from arduino](https://learn.adafruit.com/using-atsamd21-sercom-to-add-more-spi-i2c-serial-ports/overview)
