@@ -73,6 +73,10 @@ Software: [RadioHead](http://www.airspayce.com/mikem/arduino/RadioHead/classRH__
 
 [selected "datasheet"](https://www.molex.com/pdm_docs/sd/5031821852_sd.pdf), [digikey part](https://www.digikey.ca/product-detail/en/5031821852/WM12834CT-ND/5823232/?itemSeq=294349909)
 
+> Thus the SPI mode 0 (CPHA=0, CPOL=0) is the proper setting to control MMC/SDC
+
+From [How to use SDC/MMC](http://elm-chan.org/docs/mmc/mmc_e.html)
+
 ## Windspeed
 
 Options:
