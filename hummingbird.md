@@ -53,6 +53,12 @@ Battery Charging PMIC: MCP73831 4.2V [digikey](https://www.digikey.ca/product-de
 
 [handling and mounting instructions, including note on waterproofing](https://ae-bst.resource.bosch.com/media/_tech/media/application_notes/BST-BMP380-HS000.pdf)
 
+SPI mode
+
+> The SPI interface is compatible with SPI mode ‘00’ (CPOL = CPHA = ‘0’) and mode ‘11’ (CPOL = CPHA = ‘1’). The automatic selection between mode ‘00’ and ‘11’ is determined by the value of SCK after the CSB falling edge.
+
+page 41 of data sheet
+
 ## LoRa
 
 [SAM R34](https://www.digikey.ca/en/product-highlight/m/microchip-technology/sam-r34-xplained-pro-evaluation-kit) BGA package LoRa + ARM core on a chip. Cost $9
