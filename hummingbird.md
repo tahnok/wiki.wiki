@@ -90,3 +90,7 @@ Options:
 [Pin definitions](https://hackaday.io/project/8007-hack/log/41354-docs-how-the-variant-system-works-on-arduino-zero-boards)
 
 [How to use SERCOM from arduino](https://learn.adafruit.com/using-atsamd21-sercom-to-add-more-spi-i2c-serial-ports/overview)
+
+## Pin Mapping
+
+See [google sheets](https://docs.google.com/spreadsheets/d/1jqnitLXo0QyjgGcBW9F5YldQbFnHcC_EH2y532f99J4/edit?usp=sharing)
