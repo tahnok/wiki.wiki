@@ -1,0 +1,1 @@
+https://learn.sparkfun.com/tutorials/hx1-aprs-transmitter-hookup-guide/all
