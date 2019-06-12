@@ -18,3 +18,5 @@ https://ukhas.org.uk/guides:lora_tracking_guide
 [1 channel gateway (sparkfun)](https://learn.sparkfun.com/tutorials/esp32-lora-1-ch-gateway-lorawan-and-the-things-network)
 
 [LoRaWan](https://learn.sparkfun.com/tutorials/lorawan-with-prorf-and-the-things-network)
+
+https://mcuoneclipse.com/2019/02/25/contributing-an-iot-lorawan-raspberry-pi-rak831-gateway-to-the-things-network/
