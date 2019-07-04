@@ -7,3 +7,5 @@ Using Si5351
 [nodeMCU version](https://github.com/iw5ejm/multibandWSPR_nodeMCU)
 
 [arduino version with better writeup](http://appnotes.etherkit.com/2016/04/10-milliwatt-si5351a-wspr-beacon/)
+
+[jtencode library for jtX and wspr on arduino](https://github.com/etherkit/JTEncode)
