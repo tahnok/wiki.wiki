@@ -94,3 +94,8 @@ Options:
 ## Pin Mapping
 
 See [google sheets](https://docs.google.com/spreadsheets/d/1jqnitLXo0QyjgGcBW9F5YldQbFnHcC_EH2y532f99J4/edit?usp=sharing)
+
+## programming
+
+[Adalink](https://github.com/adafruit/Adafruit_Adalink)
+
