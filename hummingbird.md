@@ -99,3 +99,4 @@ See [google sheets](https://docs.google.com/spreadsheets/d/1jqnitLXo0QyjgGcBW9F5
 
 [Adalink](https://github.com/adafruit/Adafruit_Adalink)
 
+https://learn.adafruit.com/programming-microcontrollers-using-openocd-on-raspberry-pi/overview
