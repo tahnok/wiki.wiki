@@ -20,3 +20,5 @@ https://ukhas.org.uk/guides:lora_tracking_guide
 [LoRaWan](https://learn.sparkfun.com/tutorials/lorawan-with-prorf-and-the-things-network)
 
 https://mcuoneclipse.com/2019/02/25/contributing-an-iot-lorawan-raspberry-pi-rak831-gateway-to-the-things-network/
+
+ESP32 + Lora tutorial https://randomnerdtutorials.com/esp32-lora-rfm95-transceiver-arduino-ide/
