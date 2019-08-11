@@ -7,3 +7,5 @@ Purple: LORA RESET / 11
 blue: NSS / Chipselect / 12
 
 [[/hummingbird/prototype/feather_m0_datalogger.png]]
+
+[[/hummingbird/prototype/rfm9x_pinout.png]]
