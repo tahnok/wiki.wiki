@@ -8,6 +8,10 @@ blue: NSS / Chipselect / 12
 
 green: sck
 
+yellow: mosi
+
+orange: miso
+
 [[/hummingbird/prototype/feather_m0_datalogger.png]]
 
 [[/hummingbird/prototype/rfm9x_pinout.png]]
