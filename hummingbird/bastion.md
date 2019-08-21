@@ -6,3 +6,7 @@ https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md
 
 
 https://websockets.readthedocs.io/en/stable/intro.html
+
+## Client
+
+https://www.npmjs.com/package/react-websocket
