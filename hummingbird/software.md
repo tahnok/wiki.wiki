@@ -1,0 +1,1 @@
+Using STDIO from the USB serial port https://community.atmel.com/forum/redirect-stdio-usb-cdc-serial-port
