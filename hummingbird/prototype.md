@@ -15,3 +15,5 @@ orange: miso
 [[/hummingbird/prototype/feather_m0_datalogger.png]]
 
 [[/hummingbird/prototype/rfm9x_pinout.png]]
+
+[[/hummingbird/prototype/fearther_m0_schematic.png]]
