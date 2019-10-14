@@ -2,6 +2,15 @@
 
 https://wiki.satnogs.org/Antennas
 
+
+
+
+ Name | Ease of material getting | Ease of Construction | Ease of tuning
+ -----|--------------------------|----------------------|----------------
+ turnstile | ?? | ?? | ??
+ QFH | ?? | ?? | ??
+ 
+
 ## Turnstile
 
 https://sat.fg8oj.com/images/VHFUHFSatelite.pdf
