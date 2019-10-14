@@ -27,7 +27,7 @@ https://sat.fg8oj.com/images/VHFUHFSatelite.pdf
 
 [Dimension calculator](http://jcoppens.com/ant/qfh/calc.en.php)
 
-[popular build guide](www.g4ilo.com/qfh.html
+[popular build guide, coax](www.g4ilo.com/qfh.html
 
 https://www.sdrplay.com/community/viewtopic.php?f=5&t=2529
 
@@ -35,7 +35,7 @@ https://www.sdrplay.com/community/viewtopic.php?f=5&t=2529
 
 [3d printed QFH for 433](https://community.libre.space/t/an-easy-3d-printed-quadrifilar-helix-antenna/1487)
 
-
+[instructable, coax](https://www.instructables.com/id/NOAA-Satellite-Signals-with-a-PVC-QFH-Antenna-and-/)
 
 ## Double cross
 
