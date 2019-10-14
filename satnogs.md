@@ -25,6 +25,8 @@ https://sat.fg8oj.com/images/VHFUHFSatelite.pdf
 
 ### Guides
 
+[Dimension calculator](http://jcoppens.com/ant/qfh/calc.en.php)
+
 [popular build guide](www.g4ilo.com/qfh.html
 
 https://www.sdrplay.com/community/viewtopic.php?f=5&t=2529
