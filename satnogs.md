@@ -19,6 +19,12 @@ https://sat.fg8oj.com/images/VHFUHFSatelite.pdf
 
 4 separate antennas in a twisted orientation. Unclear where they are fed, and how they are connected
 
+### Theory
+
+[initial article, very mathy](http://kunstmanen.net/WKfiles/Techdocs/RQHA/RQHA2003-1.pdf)
+
+### Guides
+
 https://www.sdrplay.com/community/viewtopic.php?f=5&t=2529
 
 [parasitic QFH (no phase delay)](https://www.aeronetworks.ca/2017/12/parasitic-quadrifilar-helical-antenna.html)
