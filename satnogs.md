@@ -17,7 +17,15 @@ https://sat.fg8oj.com/images/VHFUHFSatelite.pdf
 
 ## QFH
 
+4 separate antennas in a twisted orientation. Unclear where they are fed, and how they are connected
+
 https://www.sdrplay.com/community/viewtopic.php?f=5&t=2529
+
+[parasitic QFH (no phase delay)](https://www.aeronetworks.ca/2017/12/parasitic-quadrifilar-helical-antenna.html)
+
+[3d printed QFH for 433](https://community.libre.space/t/an-easy-3d-printed-quadrifilar-helix-antenna/1487)
+
+
 
 ## Double cross
 
