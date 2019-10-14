@@ -25,6 +25,8 @@ https://sat.fg8oj.com/images/VHFUHFSatelite.pdf
 
 ### Guides
 
+[popular build guide](www.g4ilo.com/qfh.html
+
 https://www.sdrplay.com/community/viewtopic.php?f=5&t=2529
 
 [parasitic QFH (no phase delay)](https://www.aeronetworks.ca/2017/12/parasitic-quadrifilar-helical-antenna.html)
