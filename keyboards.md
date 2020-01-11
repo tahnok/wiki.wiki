@@ -1,0 +1,18 @@
+## Ergodox
+
+Built in 2018? Using currently (Jan 2020)
+
+Issues: I miss the 2 extra columns on the right for [, ] and | 
+
+## 2Fer
+
+A 2 (or maybe 3) keyboard with bluetooth for scrolling and macros: https://github.com/tahnok/qmk_firmware/tree/2fer
+
+
+## Dreams
+
+A split keyboard with a thumb cluster and a full (60% +) layout. No need for arrow keys, maybe I want F keys?
+
+https://github.com/FateNozomi/arisu-pcb
+
+https://github.com/ramonimbao/Alice-like_Handwired
