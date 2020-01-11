@@ -16,3 +16,9 @@ A split keyboard with a thumb cluster and a full (60% +) layout. No need for arr
 https://github.com/FateNozomi/arisu-pcb
 
 https://github.com/ramonimbao/Alice-like_Handwired
+
+## PCBs
+
+Nice footprints from kicad: https://github.com/daprice/keyswitches.pretty
+
+Note: kicad has cherry mx footprints
