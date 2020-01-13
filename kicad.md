@@ -1,4 +1,4 @@
-# Generaeting PCBs
+# Generating PCBs
 
 [[/kicad/gerber_settings.png]]
 
