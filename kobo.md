@@ -18,3 +18,13 @@ Installed kfmon: https://www.mobileread.com/forums/showthread.php?t=314220 which
 FBInk may be useful, a utility for showing images and text on the kobo, included with kfmon: https://github.com/NiLuJe/FBInk, with python bindings: https://github.com/NiLuJe/py-fbink/blob/master/hello.py
 
 Tried installing: https://www.mobileread.com/forums/showthread.php?t=254214 but seems to have not started things?
+
+
+## Reset
+
+    Press and hold the Home button. 
+
+    While holding the Home button, slide the power button to the right several times to turn on your eReader.
+    Continue holding the Home button and wait until the power light blinks rapidly.
+    Let go of the Home button. 
+    You'll see a Restoring message on the screen
