@@ -4,6 +4,7 @@ version: 2.4.0
 
 serial number: KG3182600024B
 
+display: 800 × 600
 
 links to follow:
 
