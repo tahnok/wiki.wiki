@@ -29,3 +29,10 @@ Tried installing: https://www.mobileread.com/forums/showthread.php?t=254214 but 
     Continue holding the Home button and wait until the power light blinks rapidly.
     Let go of the Home button. 
     You'll see a Restoring message on the screen
+
+## Developer mode?
+
+```
+[DeveloperSettings]
+EnableDebugServices=true
+```
