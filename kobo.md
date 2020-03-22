@@ -36,3 +36,7 @@ Tried installing: https://www.mobileread.com/forums/showthread.php?t=254214 but 
 [DeveloperSettings]
 EnableDebugServices=true
 ```
+
+## Wifi
+
+Seems like the wifi antenna is at the top of the PCB. Some kind of chip by inpaq (site is down) but some datasheets show the general pinout: http://mt-system.ru/sites/default/files/docs/acm4-5036-a1-cc-s.pdf
