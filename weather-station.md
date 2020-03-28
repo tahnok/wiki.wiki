@@ -1,0 +1,1 @@
+https://hackaday.com/2020/03/27/measuring-uv-c-for-about-5/  GUVA-S12SD
