@@ -22,3 +22,7 @@ https://github.com/ramonimbao/Alice-like_Handwired
 Nice footprints from kicad: https://github.com/daprice/keyswitches.pretty
 
 Note: kicad has cherry mx footprints
+
+## Quefrequency
+
+https://keeb.io/collections/frontpage/products/quefrency-60-65-split-staggered-keyboard?variant=16032981385310
