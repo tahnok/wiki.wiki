@@ -25,4 +25,8 @@ Note: kicad has cherry mx footprints
 
 ## Quefrequency
 
-https://keeb.io/collections/frontpage/products/quefrency-60-65-split-staggered-keyboard?variant=16032981385310
+https://keeb.io/collections/frontpage/products/quefrency-60-65-split-staggered-keyboard?variant=16032981385310   
+
+## Weird Aliexpress split
+
+https://www.aliexpress.com/item/33006060286.html
