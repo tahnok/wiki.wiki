@@ -34,3 +34,15 @@ https://www.aliexpress.com/item/33006060286.html
 ## Macropad
 
 https://www.thingiverse.com/thing:3078258
+
+## Key caps
+
+https://kbdfans.com
+
+tai-hao rainbow: https://www.newegg.ca/tai-hao-kdus104c02rb602/p/N82E16826962004
+
+https://pimpmykeyboard.com
+
+https://novelkeys.xyz
+
+https://kono.store/collections/keycap-sets
