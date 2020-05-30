@@ -46,3 +46,16 @@ https://pimpmykeyboard.com
 https://novelkeys.xyz
 
 https://kono.store/collections/keycap-sets
+
+## Low Profile Stuff
+
+[full set of keycaps](https://www.aliexpress.com/item/32980986552.html?spm=a2g0o.productlist.0.0.727314d8fyr5LX&algo_pvid=4b0d27a8-6562-45b1-b175-932b15267e66&algo_expid=4b0d27a8-6562-45b1-b175-932b15267e66-2&btsid=0be3743b15908696491645161e5d47&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_)
+
+[official kailh store on aliexpress](https://kailh.aliexpress.com/store/group/Keyboard-switches/4670072_514583545.html?spm=a2g0o.detail.0.0.258f602325bEDk)
+
+[switches from aliexpress](https://www.aliexpress.com/item/32959996455.html?spm=2114.12010612.8148356.59.263f7aebTAndcs)
+
+
+[novel keys](https://novelkeys.xyz/products/kailh-low-profile-switches?variant=3747939680296)
+
+[novel key caps](https://novelkeys.xyz/collections/keycaps/products/kailh-low-profile-keycaps-blank)
