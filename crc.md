@@ -8,6 +8,8 @@ Some polynomials: https://en.wikipedia.org/wiki/Cyclic_redundancy_check
 
 Generating C code with https://pycrc.org/
 
+Check implies taking the crc of the string '123456789'
+
 ## CRC-8
 
 I want to use "CRC-8" aka `0x07` aka `CRC-8-CCITT`
