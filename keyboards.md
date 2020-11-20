@@ -59,3 +59,11 @@ https://kono.store/collections/keycap-sets
 [novel keys](https://novelkeys.xyz/products/kailh-low-profile-switches?variant=3747939680296)
 
 [novel key caps](https://novelkeys.xyz/collections/keycaps/products/kailh-low-profile-keycaps-blank)
+
+## Atreus
+
+Source of truth: https://gitlab.com/technomancy/atreus
+
+assembly guide: https://atreus.technomancy.us/assembly-hand-wired.pdf
+
+
