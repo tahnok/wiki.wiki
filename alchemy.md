@@ -5,3 +5,5 @@ Set of symbols in unicode: https://en.wikipedia.org/wiki/Alchemical_symbol
 Olde symbols: https://www.alchemywebsite.com/symbols_barlet.html
 
 12 gates? http://www.levity.com/alchemy/ripgates.html
+
+PHP circle generator: https://github.com/CiaccoDavide/Alchemy-Circles-Generator
