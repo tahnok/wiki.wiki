@@ -7,3 +7,5 @@ Olde symbols: https://www.alchemywebsite.com/symbols_barlet.html
 12 gates? http://www.levity.com/alchemy/ripgates.html
 
 PHP circle generator: https://github.com/CiaccoDavide/Alchemy-Circles-Generator
+
+Gameboy instruction set: https://gbdev.gg8.se/wiki/articles/CPU_Instruction_Set
