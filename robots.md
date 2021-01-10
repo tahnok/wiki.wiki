@@ -34,3 +34,6 @@ rctestflight youtuber has stuff here: https://drive.google.com/drive/folders/1ak
 
 parts list: https://docs.google.com/document/d/1p4pylRKUG8w-osKtfz7lLCxFtsX1MI1xeiQaxpuQfts/edit
 
+## Fixed Wing / Plane
+
+https://www.instructables.com/Complete-Guide-to-Building-Your-First-DIY-RC-Foamb/
