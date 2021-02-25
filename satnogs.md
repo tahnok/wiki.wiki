@@ -25,9 +25,11 @@ https://sat.fg8oj.com/images/VHFUHFSatelite.pdf
 
 ### Guides
 
+[3d printed parts using electrical conduit](https://www.thingiverse.com/thing:4737259)
+
 [Dimension calculator](http://jcoppens.com/ant/qfh/calc.en.php)
 
-[popular build guide, coax](www.g4ilo.com/qfh.html
+[popular build guide, coax](www.g4ilo.com/qfh.html)
 
 https://www.sdrplay.com/community/viewtopic.php?f=5&t=2529
 
