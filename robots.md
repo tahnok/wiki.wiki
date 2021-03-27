@@ -53,3 +53,10 @@ parts list: https://docs.google.com/document/d/1p4pylRKUG8w-osKtfz7lLCxFtsX1MI1x
 ## Fixed Wing / Plane
 
 https://www.instructables.com/Complete-Guide-to-Building-Your-First-DIY-RC-Foamb/
+
+
+## Flight controller Software
+
+https://github.com/betaflight/betaflight
+
+https://github.com/iNavFlight/inav
