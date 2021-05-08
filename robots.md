@@ -60,3 +60,17 @@ https://www.instructables.com/Complete-Guide-to-Building-Your-First-DIY-RC-Foamb
 https://github.com/betaflight/betaflight
 
 https://github.com/iNavFlight/inav
+
+
+## Drones
+
+micro long range: https://www.thingiverse.com/thing:4054381
+
+### nano long range
+
+18650 powered FPV drone. Small, no extra camera or payload
+
+3d print + part lists for original: https://www.thingiverse.com/thing:4769576
+
+buy: https://www.getfpv.com/rekon-fpv-rekon-3-nano-lr-fpv-quad.html ($150)
+
