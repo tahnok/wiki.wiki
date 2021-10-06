@@ -1,5 +1,9 @@
 feather socket, low profile, atreus62
 
+design files: https://github.com/tahnok/harkonnen
+
+qmk firmware: https://github.com/tahnok/qmk_firmware
+
 # Firmwares
 
 ## KMK
