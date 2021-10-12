@@ -23,6 +23,7 @@ https://github.com/TeXitoi/keyberon
  - RP2040 https://www.adafruit.com/product/4884
  - ATSAMD51 https://www.adafruit.com/product/3857
  - nr52840 https://www.adafruit.com/product/4062
+ - nrf52832 https://www.adafruit.com/product/3406 (I have this one already)
  - stm32f450 https://www.adafruit.com/product/4382
  - ATSAMD21 https://www.adafruit.com/product/3403
  
