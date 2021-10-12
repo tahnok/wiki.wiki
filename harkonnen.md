@@ -26,3 +26,6 @@ https://github.com/TeXitoi/keyberon
  - stm32f450 https://www.adafruit.com/product/4382
  - ATSAMD21 https://www.adafruit.com/product/3403
  
+# Sockets
+
+Trying to lower height even more: https://www.40percent.club/2018/03/sockets.html?m=1
