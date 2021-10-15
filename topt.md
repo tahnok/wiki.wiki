@@ -1,0 +1,1 @@
+standalone sha1.c implementation: https://gist.github.com/jrabbit/1042021
