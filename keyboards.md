@@ -67,3 +67,6 @@ Source of truth: https://gitlab.com/technomancy/atreus
 assembly guide: https://atreus.technomancy.us/assembly-hand-wired.pdf
 
 
+# Sockets
+
+https://github.com/joric/nrfmicro/wiki/Sockets
